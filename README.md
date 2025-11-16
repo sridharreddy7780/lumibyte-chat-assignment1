@@ -5,6 +5,26 @@ A fully responsive chat-based analytics dashboard inspired by ChatGPT.
 Users can create sessions, ask questions, receive structured table responses, like/dislike answers, reset history, and use a modern UI optimized for both desktop and mobile.
 
 ---
+## 🖥️ Backend Requirement (Important)
+
+> ⚠️ Note: The deployed frontend URL only shows the UI.  
+> For the chat responses (tables + answers) to work, the **Node.js backend must be running locally**.
+
+### 🔧 Backend Setup (Local)
+
+1. Open a terminal and go to the backend folder:
+
+   ```bash
+   cd backend
+   cd backend
+Install dependencies (first time only):
+bash
+Copy code
+npm install
+Start the backend server:
+node server.js
+Backend will run at:
+http://localhost:4000
 
 ## 🎯 Features
 
